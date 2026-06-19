@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="AI For Me｜为我而生的AI时代。面向大学生、年轻人和普通人的AI财富机会线索网站：信息、证据、判断、行动、复盘。" />
+  <title>AI For Me｜AI时代财富机会线索站</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#hero" aria-label="AI For Me 首页">
+      <span class="brand-mark">FM</span>
+      <span>
+        <strong>AI For Me</strong>
+        <small>为我而生的AI时代</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#signals">线索</a>
+      <a href="#scanner">扫描</a>
+      <a href="#cities">城市</a>
+      <a href="#interviews">深访</a>
+      <a href="#contribute">共建</a>
+    </nav>
+    <button class="ghost-btn" id="openShortcuts" type="button">⌘ K</button>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> Second Rebuild · evidence-first money signals</div>
+        <h1>把AI时代的混乱信息，提纯成你今天能执行的财富线索。</h1>
+        <p class="lead">不是AI资讯站，不是课程分销站，也不是比赛导航站。AI For Me 只关心一件事：普通人、大学生和年轻人，如何在AI时代看见机会、判断真假、迈出第一步。</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#signals">开始刷线索</a>
+          <a class="secondary-btn" href="#scanner">输入想法，先扫一遍</a>
+        </div>
+        <div class="principle-strip" aria-label="产品原则">
+          <span>有来源</span>
+          <span>有付款人</span>
+          <span>有7天动作</span>
+          <span>有反方风险</span>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="AI For Me 系统面板">
+        <div class="orbit-card large">
+          <span class="label">核心任务</span>
+          <strong>Money Signal Feed</strong>
+          <p>具体线索 × 证据账本 × 7天验证</p>
+          <div class="mini-meter"><i style="--w:92%"></i></div>
+        </div>
+        <div class="hero-grid">
+          <div class="orbit-card"><span>01</span><b>信息</b><small>从平台/深访/城市中发现</small></div>
+          <div class="orbit-card"><span>02</span><b>证据</b><small>来源、时效、反证</small></div>
+          <div class="orbit-card"><span>03</span><b>行动</b><small>第一客户、第一交付</small></div>
+          <div class="orbit-card"><span>04</span><b>复盘</b><small>点击、咨询、成交、失败</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cockpit" id="cockpit">
+      <div class="section-head compact">
+        <p class="kicker">今日驾驶舱</p>
+        <h2>先看最重要的，不要被信息洪水拖走。</h2>
+      </div>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section class="section scanner-section" id="scanner">
+      <div class="section-head">
+        <p class="kicker">机会扫描器</p>
+        <h2>有想法先别开发，先问：谁付钱？怎么验证？哪里会失败？</h2>
+        <p>这不是算命，也不是投资建议。它只是把神农证据引擎的基本门槛做成一个交互：市场命题、付款人、第一行动、失败阈值。</p>
+      </div>
+      <div class="scanner-card">
+        <textarea id="ideaInput" placeholder="例如：我想用AI帮成都本地咖啡店做小红书图文和短视频样片，先免费做3个样板，看有没有人愿意付诊断费。"></textarea>
+        <div class="scanner-toolbar">
+          <div class="chips small">
+            <button data-template="我想在闲鱼用AI做PPT/写作/海报服务，先投10到30元测试咨询。">闲鱼接单</button>
+            <button data-template="我想在小红书做AI漫画/IP种草账号，后续接商单或卖虚拟资料。">小红书内容</button>
+            <button data-template="我想帮本地商家做AI短视频样片和活动海报，7天内找10家门店验证。">本地商家</button>
+            <button data-template="我想用Dify/Coze帮小公司搭一个客服或资料整理工作流。">AI自动化</button>
+          </div>
+          <button class="primary-btn" id="scanBtn" type="button">开始扫描</button>
+        </div>
+        <div class="scan-result" id="scanResult"></div>
+      </div>
+    </section>
+
+    <section class="section signals" id="signals">
+      <div class="section-head rowed">
+        <div>
+          <p class="kicker">Money Signal Feed</p>
+          <h2>AI搞钱线索流</h2>
+          <p>每条线索都必须尽量回答：谁付钱、交付什么、从哪里开始、证据在哪里、哪里可能失败。</p>
+        </div>
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="搜索：闲鱼 / 小红书 / PPT / 成都 / GEO / Dify" />
+          <span>⌕</span>
+        </div>
+      </div>
+      <div class="filter-row" id="filterRow"></div>
+      <div class="feed-layout">
+        <aside class="side-panel">
+          <h3>线索收录门槛</h3>
+          <ol>
+            <li>不能只是平台首页，必须指向具体来源或内部提纯页。</li>
+            <li>不能只讲“能赚钱”，必须写第一位客户在哪里。</li>
+            <li>必须有反方风险，尤其是违规、同质化、成交和交付风险。</li>
+            <li>没有链接的内容只能进灵感池，不能上首页强推。</li>
+          </ol>
+          <div class="source-badges">
+            <span class="grade s">S 官方</span><span class="grade a">A 规则</span><span class="grade b">B 深访</span><span class="grade c">C 社交</span><span class="grade d">D 待验</span>
+          </div>
+        </aside>
+        <div class="feed" id="opportunityFeed"></div>
+      </div>
+    </section>
+
+    <section class="section cities" id="cities">
+      <div class="section-head rowed">
+        <div>
+          <p class="kicker">City Radar</p>
+          <h2>城市财富机会地图</h2>
+          <p>先抓成都、杭州、深圳，再扩展长沙、上海、北京。城市不是装饰，是第一客户、同城活动和资源连接。</p>
+        </div>
+        <button class="secondary-btn" id="citySortBtn" type="button">按机会温度排序</button>
+      </div>
+      <div class="city-grid" id="cityGrid"></div>
+    </section>
+
+    <section class="section interviews" id="interviews">
+      <div class="section-head rowed">
+        <div>
+          <p class="kicker">Deep Interview Mine</p>
+          <h2>深访矿脉：把长内容提纯成可复制线索</h2>
+          <p>深访不是收藏链接。它要被拆成：证明了什么、没证明什么、可复制部分、第一行动、不可复制条件。</p>
+        </div>
+      </div>
+      <div class="interview-list" id="interviewList"></div>
+    </section>
+
+    <section class="section paths" id="paths">
+      <div class="section-head">
+        <p class="kicker">For Me Path</p>
+        <h2>不同阶段的人，应该看到不同的路线。</h2>
+      </div>
+      <div class="path-picker" id="pathPicker"></div>
+      <div class="path-result" id="pathResult"></div>
+    </section>
+
+    <section class="section contribute" id="contribute">
+      <div class="section-head rowed">
+        <div>
+          <p class="kicker">共建，不收割</p>
+          <h2>提交一条线索，帮助下一个迷茫的人少走一步弯路。</h2>
+          <p>未来可以接入表单/Issue。当前版本先提供投稿模板：越具体、越有来源、越有反证，越值得进入首页。</p>
+        </div>
+      </div>
+      <div class="contribute-grid">
+        <div class="contribute-card">
+          <h3>合格线索模板</h3>
+          <pre id="submitTemplate">机会名称：
+具体来源链接：
+谁会付钱：
+最小交付物：
+适合谁：
+7天验证动作：
+反方风险：
+你自己的观察：</pre>
+          <button class="secondary-btn" id="copyTemplate" type="button">复制模板</button>
+        </div>
+        <div class="contribute-card soft">
+          <h3>极轻商业化入口</h3>
+          <p>免费用户应获得 95% 以上基础价值。高级周报/个人机会报告只面向真正要执行落地的人，用于覆盖人工核验、维护、传播和长期更新成本。</p>
+          <button class="ghost-line" type="button" id="contactBtn">联系链屿 / 申请内测</button>
+          <small>当前仅保留入口，不做强会员墙，不制造焦虑。</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="detailDialog" class="detail-dialog">
+    <button class="close" id="closeDialog" aria-label="关闭">×</button>
+    <div id="detailContent"></div>
+  </dialog>
+
+  <div class="shortcut-modal" id="shortcutModal" aria-hidden="true">
+    <div class="shortcut-box">
+      <div class="search-wrap full"><input id="globalSearch" placeholder="输入关键词快速定位线索..." /><span>⌘K</span></div>
+      <div id="shortcutResults"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

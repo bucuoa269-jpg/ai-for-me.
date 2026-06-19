@@ -1,0 +1,12 @@
+AI For Me｜从这里开始
+
+1. 这是一个全新重构版本，不是旧版本补丁。
+2. 建议新建 GitHub 仓库：ai-for-me。
+3. 解压 ZIP 后，把文件夹里的全部内容上传到仓库根目录。
+4. 仓库首页必须直接看到 index.html、assets、docs、.github。
+5. Settings → Pages → Source 选择 GitHub Actions。
+6. Actions → Deploy AI For Me → Run workflow。
+7. 部署成功后 Ctrl + F5 强制刷新。
+
+本项目定位：AI时代财富机会线索站。
+核心公式：信息 → 证据 → 判断 → 行动 → 复盘。
